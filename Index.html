@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Formula 1 — Home</title>
+        <meta name="theme-color" content="#0b0b0b">
+        <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#">F1<span class="dot">.</span></a>
+            <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+            <nav class="site-nav">
+                <ul>
+                    <li><a href="#teams">Teams</a></li>
+                    <li><a href="#drivers">Drivers</a></li>
+                    <li><a href="#calendar">Calendar</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <h1>Feel the speed — Formula 1</h1>
+                <p class="lead">Latest teams, drivers, and race calendar — styled with an F1-inspired dark theme.</p>
+                        <div class="hero-cta">
+                            <a class="btn btn-primary" href="calendar.html">See calendar</a>
+                              <a class="btn" href="drivers.html">Meet drivers</a>
+                        </div>
+            </div>
+        </section>
+
+            <section id="teams" class="section container">
+                <h2>Top Teams</h2>
+                <div class="grid">
+                    <article class="card">
+                        <img src="assets/team-red.svg" alt="Red Speed logo" />
+                        <h3>Red Speed</h3>
+                        <p>High downforce package. Championship contender.</p>
+                    </article>
+                    <article class="card">
+                        <img src="assets/team-silver.svg" alt="Silver Aero logo" />
+                        <h3>Silver Aero</h3>
+                        <p>Power + precision. Always near the podium.</p>
+                    </article>
+                    <article class="card">
+                        <img src="assets/team-black.svg" alt="Black Stallion logo" />
+                        <h3>Black Stallion</h3>
+                        <p>Dark livery, aggressive strategy.</p>
+                    </article>
+                </div>
+            </section>
+
+        <section id="drivers" class="section alt">
+            <div class="container">
+                <h2>Featured Drivers</h2>
+                        <div class="grid">
+                            <div class="card">
+                                <img src="assets/driver-a.svg" alt="Driver A photo" />
+                                <h3>Driver A</h3>
+                                <p>Fast qualifier, great in wet.</p>
+                            </div>
+                            <div class="card">
+                                <img src="assets/driver-b.svg" alt="Driver B photo" />
+                                <h3>Driver B</h3>
+                                <p>Consistent points scorer.</p>
+                            </div>
+                            <div class="card">
+                                <img src="assets/rookie-c.svg" alt="Rookie C photo" />
+                                <h3>Rookie C</h3>
+                                <p>Young talent, quick learner.</p>
+                            </div>
+                        </div>
+            </div>
+        </section>
+
+        <section id="calendar" class="section container">
+            <h2>Upcoming Races</h2>
+            <ul class="race-list">
+                <li><strong>Round 1:</strong> Grand Prix of Speed — Mar 15</li>
+                <li><strong>Round 2:</strong> Coastal Circuit — Apr 5</li>
+                <li><strong>Round 3:</strong> Mountain Classic — May 10</li>
+            </ul>
+        </section>
+
+        <section id="about" class="section alt">
+            <div class="container">
+                <h2>About this demo</h2>
+                <p>This is a simple website made by Maxie Verstappen to compead against Iris</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> F1 Theme Website - Made with ❤️</p>
+            <small>Design inspired by motorsport aesthetics (dark, high contrast, red accents).</small>
+        </div>
+    </footer>
+
+    <script>
+        // small JS for mobile nav toggle and year update
+        (function(){
+            const btn = document.querySelector('.nav-toggle');
+            const nav = document.querySelector('.site-nav');
+            btn.addEventListener('click', ()=> nav.classList.toggle('open'));
+            document.getElementById('year').textContent = new Date().getFullYear();
+        })();
+    </script>
+</body>
+</html>

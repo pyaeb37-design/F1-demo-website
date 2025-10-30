@@ -1,0 +1,12 @@
+[
+  {"id":"team-01","name":"Red Speed","base":"United Kingdom","principal":"A. Hamilton","founded":1950,"championships":3,"wins":150,"poles":120,"podiums":420,"points":12340,"logo":"assets/team-01.svg","drivers":["driver-01","driver-04","driver-07","driver-10","driver-13","driver-16","driver-19"]},
+  {"id":"team-02","name":"Silver Aero","base":"Germany","principal":"L. Weber","founded":1968,"championships":2,"wins":98,"poles":85,"podiums":260,"points":8120,"logo":"assets/team-02.svg","drivers":["driver-02","driver-05","driver-08","driver-11","driver-14","driver-17","driver-20"]},
+  {"id":"team-03","name":"Black Stallion","base":"United States","principal":"M. Carter","founded":1985,"championships":1,"wins":66,"poles":44,"podiums":190,"points":6500,"logo":"assets/team-03.svg","drivers":["driver-03","driver-06","driver-09","driver-12","driver-15","driver-18"]},
+  {"id":"team-04","name":"Coastal Racing","base":"Portugal","principal":"R. Silva","founded":2001,"championships":0,"wins":12,"poles":9,"podiums":34,"points":980,"logo":"assets/team-04.svg","drivers":[]},
+  {"id":"team-05","name":"Alpine Dynamics","base":"France","principal":"C. Dubois","founded":1978,"championships":0,"wins":24,"poles":18,"podiums":78,"points":2450,"logo":"assets/team-05.svg","drivers":[]},
+  {"id":"team-06","name":"Phoenix Motors","base":"United States","principal":"J. Alvarez","founded":1995,"championships":1,"wins":20,"poles":14,"podiums":56,"points":1460,"logo":"assets/team-06.svg","drivers":[]},
+  {"id":"team-07","name":"Velocity Works","base":"Italy","principal":"F. Bianchi","founded":1972,"championships":0,"wins":15,"poles":10,"podiums":44,"points":1200,"logo":"assets/team-07.svg","drivers":[]},
+  {"id":"team-08","name":"Horizon GP","base":"Japan","principal":"S. Nakamura","founded":1989,"championships":0,"wins":7,"poles":5,"podiums":18,"points":680,"logo":"assets/team-08.svg","drivers":[]},
+  {"id":"team-09","name":"Nebula Engineering","base":"Russia","principal":"I. Sokolov","founded":2005,"championships":0,"wins":5,"poles":3,"podiums":12,"points":320,"logo":"assets/team-09.svg","drivers":[]},
+  {"id":"team-10","name":"Summit Racing","base":"Canada","principal":"S. Thompson","founded":1999,"championships":0,"wins":4,"poles":2,"podiums":11,"points":260,"logo":"assets/team-10.svg","drivers":[]}
+]

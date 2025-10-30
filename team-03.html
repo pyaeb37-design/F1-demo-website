@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Black Stallion — Team Profile</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../Index.html">F1<span class="dot">.</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../Index.html">Home</a></li>
+          <li><a href="../drivers.html">Drivers</a></li>
+          <li><a href="../calendar.html">Calendar</a></li>
+          <li><a href="../Index.html#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:2rem 0">
+    <a class="btn" href="../Index.html">← Back to Home</a>
+
+    <section style="margin-top:1rem;display:grid;grid-template-columns:260px 1fr;gap:1.25rem;align-items:start">
+      <div>
+        <img src="../assets/team-03.svg" alt="Black Stallion logo" style="width:240px;border-radius:8px;border:1px solid rgba(255,255,255,0.03)" />
+      </div>
+
+      <div>
+        <h1>Black Stallion</h1>
+        <p class="lead">Base: USA · Team principal: M. Carter · Founded: 1985</p>
+
+        <h3>Summary</h3>
+        <p>Black Stallion emphasises raw power and race strategy. They often produce bold race tactics and have a devoted engineering team for power unit development.</p>
+
+        <h3>Season stats (all-time)</h3>
+        <ul>
+          <li>Championships: 1</li>
+          <li>Race wins: 66</li>
+          <li>Pole positions: 44</li>
+          <li>Podiums: 190</li>
+          <li>Constructors' points (approx): 6,500</li>
+        </ul>
+
+        <h3>Current lineup</h3>
+        <ul>
+          <li><a href="../drivers/driver-03.html">Ana Pérez</a></li>
+          <li><a href="../drivers/driver-06.html">Sophie Martin</a></li>
+          <li><a href="../drivers/driver-09.html">Emma Clarke</a></li>
+          <li><a href="../drivers/driver-12.html">Aisha Khan</a></li>
+          <li><a href="../drivers/driver-15.html">Liam O'Connor</a></li>
+          <li><a href="../drivers/driver-18.html">Chen Wei</a></li>
+        </ul>
+
+        <h3>Notable former drivers</h3>
+        <p>Several drivers have used Black Stallion as a springboard to major championship contention.</p>
+
+        <h3>Notes</h3>
+        <p>Black Stallion emphasises experimentation with setups and is often first to try new compound strategies during races.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> F1 Theme Demo — Black Stallion</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

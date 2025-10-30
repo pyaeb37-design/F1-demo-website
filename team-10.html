@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Summit Racing — Team Profile</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../Index.html">F1<span class="dot">.</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="../Index.html">Home</a></li>
+          <li><a href="../drivers.html">Drivers</a></li>
+          <li><a href="../calendar.html">Calendar</a></li>
+          <li><a href="../Index.html#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:2rem 0">
+    <a class="btn" href="../Index.html">← Back to Home</a>
+
+    <section style="margin-top:1rem;display:grid;grid-template-columns:260px 1fr;gap:1.25rem;align-items:start">
+      <div>
+        <img src="../assets/team-10.svg" alt="Summit Racing logo" style="width:240px;border-radius:8px;border:1px solid rgba(255,255,255,0.03)" />
+      </div>
+
+      <div>
+        <h1>Summit Racing</h1>
+        <p class="lead">Base: Canada · Team principal: S. Thompson · Founded: 1999</p>
+
+        <h3>Summary</h3>
+        <p>Summit Racing is a pragmatic team focusing on reliability and incremental gains. They often outperform budget expectations with clever engineering.</p>
+
+        <h3>Season stats (all-time)</h3>
+        <ul>
+          <li>Championships: 0</li>
+          <li>Race wins: 4</li>
+          <li>Pole positions: 2</li>
+          <li>Podiums: 11</li>
+          <li>Constructors' points (approx): 260</li>
+        </ul>
+
+        <h3>Current lineup</h3>
+        <p style="color:var(--muted)">No full-time race drivers assigned in this demo. Use this page to add partner news and technical updates.</p>
+
+        <h3>Notes</h3>
+        <p>Summit Racing relies on smart packaging solutions and efficient pitwork to stay competitive.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> F1 Theme Demo — Summit Racing</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160">
+  <rect width="100%" height="100%" rx="12" fill="#0b0b12"/>
+  <circle cx="60" cy="80" r="44" fill="#2b8cff"/>
+  <text x="60" y="88" font-family="Roboto Condensed, Arial" font-weight="700" font-size="48" fill="#fff" text-anchor="middle">AP</text>
+  <text x="140" y="50" font-family="Roboto Condensed, Arial" font-weight="700" font-size="20" fill="#9aa0a6">Ana Pérez</text>
+  <text x="140" y="82" font-family="Roboto Condensed, Arial" font-weight="400" font-size="14" fill="#9aa0a6">Black Stallion</text>
+</svg>

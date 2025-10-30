@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>About — F1 Theme Demo</title>
+  <meta name="description" content="About the F1 Theme Demo site: mission, credits, and project info">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="Index.html">F1<span class="dot">.</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="Index.html">Home</a></li>
+          <li><a href="drivers.html">Drivers</a></li>
+          <li><a href="calendar.html">Calendar</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" style="padding:2.5rem 0">
+      <div class="hero-inner">
+        <h1>About this F1 Theme Demo</h1>
+        <p class="lead">A lightweight, responsive demo site showcasing an F1-inspired theme: drivers, teams, and the race calendar. Use it as a starting point for learning, prototyping or publishing a static motorsport site.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Mission</h2>
+      <p>Provide a minimal, stylish template for presenting motorsport content — teams, driver pages, and a calendar — with a dark, high-contrast visual style inspired by modern F1 designs.</p>
+    </section>
+
+    <section class="section alt">
+      <h2>What you'll find here</h2>
+      <ul>
+        <li>Home page with hero and quick links</li>
+        <li>Drivers directory with individual profile pages</li>
+        <li>Team pages and SVG logos</li>
+        <li>Race calendar page with a small client-side renderer</li>
+        <li>Responsive layout and accessible navigation</li>
+      </ul>
+    </section>
+
+    <section class="section">
+      <h2>Credits</h2>
+      <p>Template and demo content generated as part of a code exercise. SVG logos and placeholder data are included for demonstration purposes.</p>
+      <p>Fonts: <a href="https://fonts.google.com/specimen/Roboto+Condensed" target="_blank" rel="noopener">Roboto Condensed</a>.</p>
+    </section>
+
+    <section class="section alt">
+      <h2>Contributors & Data</h2>
+      <p>The drivers and teams listed are fictional demo entries. If you want real driver/team data imported, provide a CSV/JSON and I can wire it into the site to generate pages automatically.</p>
+    </section>
+
+    <section class="section">
+      <h2>Contact / Next steps</h2>
+      <p>If you'd like enhancements, I can:</p>
+      <ul>
+        <li>Import real data from a CSV/JSON and regenerate driver/team pages</li>
+        <li>Add search and filters to the drivers index</li>
+        <li>Improve accessibility and add tests</li>
+        <li>Wire up deployment to GitHub Pages or Netlify</li>
+      </ul>
+      <p>To get started, tell me which enhancement you'd like or upload the data and I'll integrate it.</p>
+    </section>
+
+    <section class="section alt">
+      <h2>Quick links</h2>
+      <ul>
+        <li><a href="drivers.html">Drivers</a></li>
+        <li><a href="teams/team-01.html">Red Speed (team)</a></li>
+        <li><a href="calendar.html">Calendar</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> F1 Theme Demo — About</p>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>

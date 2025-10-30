@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Race Calendar — F1 Theme</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="Index.html">F1<span class="dot">.</span></a>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="Index.html">Home</a></li>
+          <li><a href="Index.html#teams">Teams</a></li>
+          <li><a href="Index.html#drivers">Drivers</a></li>
+          <li><a href="calendar.html">Calendar</a></li>
+          <li><a href="Index.html#about">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section container">
+      <h1>Race Calendar</h1>
+      <p class="lead">Full season calendar with rounds, locations and dates. Use this page as a starting point for richer calendar integrations (CSV/JSON import, ICS export, or map view).</p>
+
+      <div id="calendar-app" class="grid" style="margin-top:1.5rem">
+        <!-- JS will populate cards here for each race -->
+      </div>
+
+      <div style="margin-top:1.5rem">
+        <a class="btn" href="Index.html">← Back to Home</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> F1 Theme Demo — Built with ❤️</p>
+      <small>Design inspired by motorsport aesthetics (dark, high contrast, red accents).</small>
+    </div>
+  </footer>
+
+  <script>
+    // small calendar renderer (client-side static)
+    (function(){
+      const races = [
+        {round:1, name:'Grand Prix of Speed', date:'2026-03-15', location:'Speed Circuit'},
+        {round:2, name:'Coastal Circuit', date:'2026-04-05', location:'Seaside Park'},
+        {round:3, name:'Mountain Classic', date:'2026-05-10', location:'Highland Raceway'},
+        {round:4, name:'Urban Sprint', date:'2026-06-02', location:'City Street Course'},
+        {round:5, name:'Desert 300', date:'2026-07-18', location:'Dune International'}
+      ];
+
+      const container = document.getElementById('calendar-app');
+      function mkCard(r){
+        const el = document.createElement('article');
+        el.className = 'card';
+        el.innerHTML = `
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem">
+            <strong>Round ${r.round}</strong>
+            <time datetime="${r.date}">${new Date(r.date).toLocaleDateString()}</time>
+          </div>
+          <h3 style="margin:0 0 0.5rem 0">${r.name}</h3>
+          <p style="margin:0;color:var(--muted)">${r.location}</p>
+        `;
+        return el;
+      }
+
+      races.forEach(r => container.appendChild(mkCard(r)));
+
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
